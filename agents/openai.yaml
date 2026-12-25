@@ -1,0 +1,4 @@
+interface:
+  display_name: "Intent-Driven Tasks"
+  short_description: "理清尚未成形的目标，跟进决定与变化，用实际成果判断完成度"
+  default_prompt: "用 $intent-driven-tasks 根据我当前的意图和已经确认的决定，帮我推进这件事。"
